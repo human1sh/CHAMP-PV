@@ -6,6 +6,9 @@
 
 This repository implements a **Physics-Constrained Hybrid Neural Network (PCHNN)** designed to predict daily Photovoltaic (PV) Performance Ratio ($\text{PR} = \text{Energy} / [\text{Capacity} \times \text{POA Irradiation}]$). The project tests a central hypothesis: **Does incorporating explicit algebraic solar physics into a neural network enable robust extrapolation to older panels where purely data-driven machine learning models fail?**
 
+> **Interdisciplinary Origin (Astrophysics SED Inverse Modeling $\leftrightarrow$ PV SciML):**
+> Developed alongside multi-wavelength **UltraVISTA** and **KiDS+VIKING** Spectral Energy Distribution (SED) inverse modeling (**EAZY** / **FAST++**), `CHAMP-PV` translates the same constrained physical-inference principle—inverting noisy multi-band/multi-sensor observations under explicit physical priors—into industrial energy reliability. Just as stellar-population priors prevent unphysical galaxy parameter fits, `CHAMP-PV`'s algebraic backbone and autograd monotonicity constraint ($\partial\text{PR}/\partial\text{age} \le 0$) prevent unphysical extrapolation on out-of-distribution aging panels ($\ge 10\text{ yr}$).
+
 ---
 
 ## 🏗️ 1. Mathematical Formulation & Physics Backbone
