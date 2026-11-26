@@ -1,0 +1,12 @@
+data:
+  path: "data/"
+  seed: 42
+
+model:
+  use_nn: true
+  residual_bound: 0.25
+
+training:
+  epochs: 200
+  lr: 1.0e-3
+  monotonicity_weight: 1.0
