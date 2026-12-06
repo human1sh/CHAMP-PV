@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use CHAMP-PV in your research or engineering workflows, please cite it as below."
+type: software
+title: "CHAMP-PV: Hybrid Photovoltaic Degradation Digital Twin"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/human1sh/CHAMP-PV"
+authors:
+  - family-names: Bhisikar
+    given-names: Himanshu Abhay
+    orcid: "https://orcid.org/0000-0001-9477-1057"
